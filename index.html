@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>레스토랑이름</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress"></div>
+
+<div class="top"><span id="openNow">영업 상태 표시</span><span>영업시간 · 전화번호</span></div>
+
+<header id="header">
+  <a class="brand" href="#top" aria-label="홈"><span class="ph logo-ph">메인로고</span><b>레스토랑이름</b></a>
+  <nav aria-label="주요 메뉴">
+    <a href="#story">메뉴 1</a><a href="#menu">메뉴 2</a><a href="#gallery">메뉴 3</a><a href="#visit">메뉴 4</a>
+  </nav>
+  <div class="tools">
+    <button class="pill" data-open="reserve">예약하기</button>
+    <button class="burger" data-action="menu" aria-label="메뉴 열기"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="ph bg">히어로 이미지 · 1800×1000</div>
+  <div class="card">
+    <span>소제목 1</span>
+    <h1>메인 슬로건</h1>
+    <p>설명 1</p>
+    <div class="row"><button class="btn" data-open="reserve">예약하기</button><button class="btn ghost" data-open="story">브랜드 스토리</button></div>
+  </div>
+</section>
+
+<section class="wrap story" id="story">
+  <div class="reveal">
+    <h2 class="sec-h">스토리 섹션 제목</h2>
+    <p>스토리 설명 1</p>
+    <p>스토리 설명 2</p>
+    <button class="link" data-open="story">자세히 보기</button>
+  </div>
+  <div class="ph tall reveal">스토리 이미지 · 720×850</div>
+</section>
+
+<section class="menu-s" id="menu">
+  <div class="wrap">
+    <h2 class="sec-h">메뉴 섹션 제목</h2>
+    <div class="tabs" role="tablist">
+      <button class="on" data-tab="all">전체</button><button data-tab="food">분류 1</button><button data-tab="drink">분류 2</button><button data-tab="dessert">분류 3</button>
+    </div>
+    <div class="m-grid">
+      <article data-type="food" data-dish="0"><div class="ph">메뉴 이미지 1</div><button class="fav" aria-label="찜하기">♡</button><b>메뉴 이름 1</b><small>메뉴 설명 1</small><em>00,000원</em></article>
+      <article data-type="food" data-dish="1"><div class="ph">메뉴 이미지 2</div><button class="fav" aria-label="찜하기">♡</button><b>메뉴 이름 2</b><small>메뉴 설명 2</small><em>00,000원</em></article>
+      <article data-type="drink" data-dish="2"><div class="ph">메뉴 이미지 3</div><button class="fav" aria-label="찜하기">♡</button><b>메뉴 이름 3</b><small>메뉴 설명 3</small><em>00,000원</em></article>
+      <article data-type="dessert" data-dish="3"><div class="ph">메뉴 이미지 4</div><button class="fav" aria-label="찜하기">♡</button><b>메뉴 이름 4</b><small>메뉴 설명 4</small><em>00,000원</em></article>
+      <article data-type="food" data-dish="4"><div class="ph">메뉴 이미지 5</div><button class="fav" aria-label="찜하기">♡</button><b>메뉴 이름 5</b><small>메뉴 설명 5</small><em>00,000원</em></article>
+      <article data-type="drink" data-dish="5"><div class="ph">메뉴 이미지 6</div><button class="fav" aria-label="찜하기">♡</button><b>메뉴 이름 6</b><small>메뉴 설명 6</small><em>00,000원</em></article>
+    </div>
+    <p class="fav-note" id="favNote"></p>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="rev on"><h2>손님 후기 문구 1</h2><small>후기 작성자 1</small></div>
+  <div class="rev"><h2>손님 후기 문구 2</h2><small>후기 작성자 2</small></div>
+  <div class="rev"><h2>손님 후기 문구 3</h2><small>후기 작성자 3</small></div>
+  <div class="dots"><button class="on" aria-label="후기 1"></button><button aria-label="후기 2"></button><button aria-label="후기 3"></button></div>
+</section>
+
+<section class="wrap gallery" id="gallery">
+  <h2 class="sec-h">갤러리 섹션 제목</h2>
+  <div class="g-grid">
+    <button class="ph" data-img="0">갤러리 이미지 1</button><button class="ph" data-img="1">갤러리 이미지 2</button>
+    <button class="ph" data-img="2">갤러리 이미지 3</button><button class="ph" data-img="3">갤러리 이미지 4</button>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="v-in">
+    <div>
+      <h2 class="sec-h">오시는 길 섹션 제목</h2>
+      <p>주소 문구 <button class="copy" data-action="copy">주소 복사</button></p>
+      <table class="hours">
+        <tr><th>평일</th><td>00:00 – 00:00</td></tr>
+        <tr><th>주말</th><td>00:00 – 00:00</td></tr>
+        <tr><th>휴무</th><td>휴무일 문구</td></tr>
+      </table>
+      <button class="btn" data-open="reserve">예약하기</button>
+    </div>
+    <div class="ph map">지도 이미지 · 900×600</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span class="ph logo-ph">푸터 로고</span>
+  <span>주소 · 전화번호</span>
+  <form class="news-f" data-form="news" novalidate>
+    <input id="n-mail" type="email" placeholder="소식 받을 이메일" aria-label="이메일"><button type="submit">구독</button>
+  </form>
+  <small>© 레스토랑이름. 저작권 문구</small>
+</footer>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <button class="x" data-action="close" aria-label="닫기">×</button>
+  <a href="#story">메뉴 1</a><a href="#menu">메뉴 2</a><a href="#gallery">메뉴 3</a><a href="#visit">메뉴 4</a>
+  <button class="btn" data-open="reserve">예약하기</button>
+</aside>
+
+<div class="overlay" id="overlay" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="x" data-action="close" aria-label="닫기">×</button>
+  <div id="modal-body"></div>
+</div>
+<button class="top-btn" id="topBtn" aria-label="맨 위로">↑</button>
+<div class="toast" id="toast" role="status"></div>
+<script src="js.js"></script>
+</body>
+</html>
